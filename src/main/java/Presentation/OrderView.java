@@ -116,9 +116,9 @@ public class OrderView extends JFrame {
             int option = JOptionPane.showOptionDialog(
                     this,
                     "Factură creată:\nClient: " + bill.clientName() +
-                            "\nProduct: " + bill.productName() +
-                            "\nQuantity: " + bill.quantity() +
-                            "\nTotal Price: " + bill.totalPrice(),
+                            "\nProdus: " + bill.productName() +
+                            "\nCantitate: " + bill.quantity() +
+                            "\nPreț total: " + bill.totalPrice(),
                     "Factură creată",
                     JOptionPane.YES_NO_OPTION,
                     JOptionPane.INFORMATION_MESSAGE,

@@ -26,12 +26,12 @@ public class PDF {
             Font titleFont = FontFactory.getFont(FontFactory.HELVETICA_BOLD, 18);
             Font bodyFont = FontFactory.getFont(FontFactory.HELVETICA, 12);
 
-            document.add(new Paragraph("Bill", titleFont));
-            document.add(new Paragraph("Order ID: " + bill.orderId(), bodyFont));
+            document.add(new Paragraph("Factura", titleFont));
+            document.add(new Paragraph("Comanda ID: " + bill.orderId(), bodyFont));
             document.add(new Paragraph("Client: " + bill.clientName(), bodyFont));
-            document.add(new Paragraph("Product: " + bill.productName(), bodyFont));
-            document.add(new Paragraph("Quantity: " + bill.quantity(), bodyFont));
-            document.add(new Paragraph("Total Price: " + bill.totalPrice(), bodyFont));
+            document.add(new Paragraph("Produs: " + bill.productName(), bodyFont));
+            document.add(new Paragraph("Cantitate : " + bill.quantity(), bodyFont));
+            document.add(new Paragraph("Pret total: " + bill.totalPrice(), bodyFont));
 
             document.close();
         } catch (Exception e) {

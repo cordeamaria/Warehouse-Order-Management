@@ -142,7 +142,7 @@ public class ClientView extends JFrame {
      */
     private void refreshTable() {
         List<Client> clients = clientService.getAllClients();
-        JTable newTable = Table.createTable(clients); // presupune reflecție
+        JTable newTable = Table.createTable(clients);
         clientTable.setModel(newTable.getModel());
     }
 
