@@ -1,41 +1,41 @@
-# Gestiune Comenzi Depozit
+# Warehouse Order Management
 
-Aplicația Java oferă o soluție completă pentru gestionarea comenzilor într-un depozit, cu interfață grafică și conectare la baza de date.
+The Java application provides a complete solution for managing orders in a warehouse, with a graphical user interface and database connectivity.
 
-## Funcționalități principale
+## Main Features
 
-### Gestiune clienți
-- Adăugare / modificare / ștergere clienți  
-- Vizualizare listă clienți în tabel
+### Customer Management
+- Add / edit / delete customers  
+- View customer list in a table
 
-### Gestiune produse
-- Adăugare / modificare / ștergere produse  
-- Vizualizare stoc disponibil  
-- Actualizare automată a stocului la plasarea comenzilor
+### Product Management
+- Add / edit / delete products  
+- View available stock  
+- Automatic stock update when placing orders
 
-### Gestiune comenzi
-- Creare comenzi prin asociere client-produs  
-- Verificare automată a stocului disponibil  
-- Generare factură pentru fiecare comandă  
-- Export factură în format PDF
+### Order Management
+- Create orders by associating customer and product  
+- Automatic stock availability check  
+- Generate an invoice for each order  
+- Export invoice in PDF format
 
-### Raportare
-- Istoric facturi generat  
-- Vizualizare toate tranzacțiile
+### Reporting
+- Generate invoice history  
+- View all transactions
 
-## Tehnologii utilizate
-- Arhitectură stratificată (Presentation - BusinessLogic - DataAccess - Model)  
-- Reflection pentru generare dinamică de tabele și interogări SQL  
-- Java Records pentru facturi imutabile  
-- Swing pentru interfața grafică  
-- iTextPDF pentru generarea de facturi PDF
+## Technologies Used
+- Layered architecture (Presentation - BusinessLogic - DataAccess - Model)  
+- Reflection for dynamic table and SQL query generation  
+- Java Records for immutable invoices  
+- Swing for the graphical interface  
+- iTextPDF for PDF invoice generation
 
-## Cum se folosește
+## How to Use
 
-### Configurare baza de date
-1. Creează baza de date `orders` în MySQL  
-2. Configurează conexiunea în `ConnectionFactory` (user/parolă)
+### Database Configuration
+1. Create the `orders` database in MySQL  
+2. Configure the connection in `ConnectionFactory` (username/password)
 
-### Rulează aplicația
+### Run the Application
 ```bash
 java Presentation.MainFrame
